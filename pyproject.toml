@@ -27,7 +27,7 @@ goxlrutil-api = "0.0.2"
 black = "26.12.0"
 pre-commit = "4.7.0"
 pre-commit-hooks = "6.0.0"
-pylint = "4.2.0"
+pylint = "4.2.1"
 
 [tool.poetry.urls]
 "Bug Tracker" = "https://github.com/timmo001/homeassistant-integration-goxlr-utility/issues"
